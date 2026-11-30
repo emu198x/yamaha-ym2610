@@ -14,7 +14,7 @@ categories = ["emulators"]
 
 [dependencies]
 emu198x-gi-ay-3-8910 = "0.6.0"
-emu198x-yamaha-ym2612 = { path = "../emu198x-yamaha-ym2612", version = "0.1.0" }
+emu198x-yamaha-ym2612 = "0.1.0"
 serde = { workspace = true }
 
 [dev-dependencies]
