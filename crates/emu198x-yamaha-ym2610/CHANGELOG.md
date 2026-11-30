@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-11-30
+
+### Changed
+
+- Released from its own repository, [emu198x/yamaha-ym2610](https://github.com/emu198x/yamaha-ym2610), with its history. No change to the code.
+
+## [0.1.0]
+
 ### Added
 
 - The YM2610: FM through the YM2612 crate's pipeline with channels 1 and 4 unconnected, the SSG through the AY-3-8910 crate, and ADPCM-A and ADPCM-B. Nine oracle scripts match ymfm's ADPCM engines sample for sample.
