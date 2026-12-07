@@ -25,9 +25,9 @@ checksum = "edd0f118536f44f5ccd48bcb8b111bdc3de888b58c74639dfb034a357d0f206d"
 
 [[package]]
 name = "emu198x-gi-ay-3-8910"
-version = "0.6.1"
+version = "0.6.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f31e0881240bff8e895d8e4712ce6567f36fb0de65984b5e10d8dcaf922d4247"
+checksum = "0eac2e9143d54c0bb1b11e4a8fab9ffbe1066e3f8be5ffa6e7a9ba7ebf7a354f"
 dependencies = [
  "serde",
 ]
@@ -44,9 +44,9 @@ dependencies = [
 
 [[package]]
 name = "emu198x-yamaha-ym2612"
-version = "0.1.0"
+version = "0.1.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "58537a5263c55e06ebbdc91e510833dd4d5c72833f1975d0f95485f1afa6ed5e"
+checksum = "db1e156d959be6b4a8e8e9ce3b28d834ff6b1e59d846d17fceb55700f39df696"
 dependencies = [
  "serde",
 ]
